@@ -1,0 +1,922 @@
+filepath,style,artist,width,height,split
+images/Baroque_0000.jpg,Baroque,Unknown Artist,512,405,train
+images/Impressionism_0000.jpg,Impressionism,edouard-manet,512,402,train
+images/Baroque_0001.jpg,Baroque,frans-hals,408,512,train
+images/Impressionism_0002.jpg,Impressionism,Unknown Artist,512,346,train
+images/Impressionism_0003.jpg,Impressionism,william-merritt-chase,402,512,train
+images/Baroque_0002.jpg,Baroque,bartolome-esteban-murillo,365,512,train
+images/Impressionism_0004.jpg,Impressionism,joaquã­n-sorolla,360,512,train
+images/Impressionism_0006.jpg,Impressionism,Unknown Artist,512,410,train
+images/Baroque_0003.jpg,Baroque,Unknown Artist,405,512,train
+images/Baroque_0004.jpg,Baroque,Unknown Artist,437,512,train
+images/Impressionism_0008.jpg,Impressionism,Unknown Artist,512,394,train
+images/Baroque_0005.jpg,Baroque,Unknown Artist,366,512,train
+images/Impressionism_0009.jpg,Impressionism,Unknown Artist,512,507,train
+images/Cubism_0000.jpg,Cubism,Unknown Artist,420,512,train
+images/Baroque_0006.jpg,Baroque,Unknown Artist,400,512,train
+images/Impressionism_0010.jpg,Impressionism,william-merritt-chase,512,346,train
+images/Impressionism_0011.jpg,Impressionism,Unknown Artist,512,371,train
+images/Impressionism_0012.jpg,Impressionism,john-henry-twachtman,512,442,train
+images/Impressionism_0013.jpg,Impressionism,Unknown Artist,512,434,train
+images/Baroque_0007.jpg,Baroque,frans-hals,431,512,train
+images/Cubism_0001.jpg,Cubism,Unknown Artist,427,512,train
+images/Impressionism_0017.jpg,Impressionism,camille-pissarro,503,512,train
+images/Impressionism_0019.jpg,Impressionism,Unknown Artist,512,420,train
+images/Impressionism_0021.jpg,Impressionism,john-henry-twachtman,512,347,train
+images/Impressionism_0022.jpg,Impressionism,alfred-sisley,512,376,train
+images/Baroque_0008.jpg,Baroque,peter-paul-rubens,384,512,train
+images/Baroque_0009.jpg,Baroque,Unknown Artist,403,512,train
+images/Impressionism_0024.jpg,Impressionism,boris-kustodiev,512,341,train
+images/Impressionism_0025.jpg,Impressionism,antoine-blanchard,512,375,train
+images/Impressionism_0026.jpg,Impressionism,john-henry-twachtman,512,419,train
+images/Impressionism_0027.jpg,Impressionism,camille-pissarro,392,512,train
+images/Baroque_0010.jpg,Baroque,frans-hals,384,512,train
+images/Baroque_0012.jpg,Baroque,bartolome-esteban-murillo,512,394,train
+images/Impressionism_0028.jpg,Impressionism,john-henry-twachtman,327,512,train
+images/Impressionism_0029.jpg,Impressionism,pierre-auguste-renoir,512,325,train
+images/Impressionism_0030.jpg,Impressionism,Unknown Artist,512,321,train
+images/Baroque_0013.jpg,Baroque,Unknown Artist,457,512,train
+images/Impressionism_0031.jpg,Impressionism,eugene-boudin,413,512,train
+images/Impressionism_0032.jpg,Impressionism,Unknown Artist,393,512,train
+images/Baroque_0014.jpg,Baroque,Unknown Artist,406,512,train
+images/Impressionism_0033.jpg,Impressionism,berthe-morisot,512,296,train
+images/Impressionism_0035.jpg,Impressionism,Unknown Artist,361,512,train
+images/Impressionism_0036.jpg,Impressionism,john-henry-twachtman,512,354,train
+images/Baroque_0015.jpg,Baroque,peter-paul-rubens,420,512,train
+images/Cubism_0003.jpg,Cubism,Unknown Artist,394,512,train
+images/Baroque_0016.jpg,Baroque,peter-paul-rubens,197,512,train
+images/Impressionism_0040.jpg,Impressionism,edgar-degas,512,415,train
+images/Impressionism_0041.jpg,Impressionism,Unknown Artist,512,401,train
+images/Impressionism_0043.jpg,Impressionism,camille-pissarro,426,512,train
+images/Impressionism_0045.jpg,Impressionism,joaquã­n-sorolla,512,345,train
+images/Impressionism_0048.jpg,Impressionism,antoine-blanchard,512,371,train
+images/Impressionism_0049.jpg,Impressionism,alfred-sisley,439,512,train
+images/Impressionism_0051.jpg,Impressionism,Unknown Artist,512,434,train
+images/Impressionism_0052.jpg,Impressionism,Unknown Artist,512,407,train
+images/Baroque_0017.jpg,Baroque,Unknown Artist,389,512,train
+images/Cubism_0005.jpg,Cubism,Unknown Artist,512,385,train
+images/Impressionism_0055.jpg,Impressionism,Unknown Artist,512,456,train
+images/Impressionism_0056.jpg,Impressionism,alfred-sisley,512,380,train
+images/Impressionism_0058.jpg,Impressionism,edouard-manet,350,512,train
+images/Baroque_0018.jpg,Baroque,Unknown Artist,445,512,train
+images/Impressionism_0059.jpg,Impressionism,Unknown Artist,512,318,train
+images/Impressionism_0060.jpg,Impressionism,alfred-sisley,512,371,train
+images/Impressionism_0061.jpg,Impressionism,Unknown Artist,512,454,train
+images/Impressionism_0062.jpg,Impressionism,camille-pissarro,512,386,train
+images/Cubism_0006.jpg,Cubism,fernand-leger,512,382,train
+images/Impressionism_0063.jpg,Impressionism,Unknown Artist,512,347,train
+images/Baroque_0019.jpg,Baroque,bartolome-esteban-murillo,341,512,train
+images/Cubism_0007.jpg,Cubism,Unknown Artist,419,512,train
+images/Impressionism_0064.jpg,Impressionism,joaquã­n-sorolla,512,329,train
+images/Baroque_0020.jpg,Baroque,Unknown Artist,512,512,train
+images/Cubism_0008.jpg,Cubism,Unknown Artist,315,512,train
+images/Baroque_0021.jpg,Baroque,Unknown Artist,512,457,train
+images/Impressionism_0065.jpg,Impressionism,edouard-manet,410,512,train
+images/Impressionism_0067.jpg,Impressionism,Unknown Artist,512,406,train
+images/Cubism_0009.jpg,Cubism,Unknown Artist,416,512,train
+images/Impressionism_0068.jpg,Impressionism,Unknown Artist,459,512,train
+images/Baroque_0022.jpg,Baroque,Unknown Artist,512,329,train
+images/Impressionism_0070.jpg,Impressionism,berthe-morisot,512,358,train
+images/Cubism_0010.jpg,Cubism,Unknown Artist,512,349,train
+images/Impressionism_0071.jpg,Impressionism,alfred-sisley,405,512,train
+images/Impressionism_0072.jpg,Impressionism,camille-pissarro,512,429,train
+images/Impressionism_0073.jpg,Impressionism,Unknown Artist,512,370,train
+images/Cubism_0011.jpg,Cubism,fernand-leger,512,417,train
+images/Impressionism_0074.jpg,Impressionism,Unknown Artist,512,417,train
+images/Impressionism_0075.jpg,Impressionism,Unknown Artist,433,512,train
+images/Baroque_0023.jpg,Baroque,Unknown Artist,426,512,train
+images/Baroque_0024.jpg,Baroque,Unknown Artist,512,381,train
+images/Impressionism_0077.jpg,Impressionism,camille-pissarro,421,512,train
+images/Impressionism_0078.jpg,Impressionism,Unknown Artist,512,465,train
+images/Impressionism_0079.jpg,Impressionism,Unknown Artist,260,512,train
+images/Impressionism_0082.jpg,Impressionism,nikolay-bogdanov-belsky,419,512,train
+images/Cubism_0012.jpg,Cubism,Unknown Artist,512,418,train
+images/Impressionism_0083.jpg,Impressionism,konstantin-korovin,512,326,train
+images/Impressionism_0086.jpg,Impressionism,alfred-sisley,512,367,train
+images/Baroque_0026.jpg,Baroque,Unknown Artist,512,295,train
+images/Cubism_0013.jpg,Cubism,Unknown Artist,416,512,train
+images/Impressionism_0088.jpg,Impressionism,william-merritt-chase,299,512,train
+images/Impressionism_0089.jpg,Impressionism,pierre-auguste-renoir,441,512,train
+images/Baroque_0027.jpg,Baroque,frans-hals,404,512,train
+images/Cubism_0014.jpg,Cubism,Unknown Artist,400,512,train
+images/Impressionism_0090.jpg,Impressionism,henri-martin,258,512,train
+images/Cubism_0015.jpg,Cubism,ernst-ludwig-kirchner,380,512,train
+images/Impressionism_0092.jpg,Impressionism,konstantin-korovin,512,408,train
+images/Baroque_0028.jpg,Baroque,Unknown Artist,418,512,train
+images/Impressionism_0093.jpg,Impressionism,Unknown Artist,512,344,train
+images/Impressionism_0096.jpg,Impressionism,Unknown Artist,512,363,train
+images/Impressionism_0097.jpg,Impressionism,konstantin-korovin,512,421,train
+images/Impressionism_0098.jpg,Impressionism,Unknown Artist,409,512,train
+images/Impressionism_0099.jpg,Impressionism,Unknown Artist,409,512,train
+images/Impressionism_0106.jpg,Impressionism,berthe-morisot,512,328,train
+images/Impressionism_0107.jpg,Impressionism,Unknown Artist,512,285,train
+images/Impressionism_0108.jpg,Impressionism,Unknown Artist,499,512,train
+images/Baroque_0030.jpg,Baroque,Unknown Artist,475,512,train
+images/Baroque_0031.jpg,Baroque,Unknown Artist,512,409,train
+images/Baroque_0032.jpg,Baroque,Unknown Artist,395,512,train
+images/Baroque_0033.jpg,Baroque,peter-paul-rubens,352,512,train
+images/Impressionism_0109.jpg,Impressionism,Unknown Artist,512,367,train
+images/Impressionism_0110.jpg,Impressionism,Unknown Artist,512,422,train
+images/Impressionism_0111.jpg,Impressionism,Unknown Artist,512,313,train
+images/Baroque_0034.jpg,Baroque,Unknown Artist,390,512,train
+images/Baroque_0035.jpg,Baroque,Unknown Artist,449,512,train
+images/Impressionism_0112.jpg,Impressionism,Unknown Artist,359,512,train
+images/Cubism_0016.jpg,Cubism,Unknown Artist,361,512,train
+images/Impressionism_0114.jpg,Impressionism,Unknown Artist,512,419,train
+images/Cubism_0017.jpg,Cubism,Unknown Artist,512,472,train
+images/Impressionism_0115.jpg,Impressionism,Unknown Artist,409,512,train
+images/Baroque_0036.jpg,Baroque,Unknown Artist,512,414,train
+images/Cubism_0018.jpg,Cubism,Unknown Artist,423,512,train
+images/Cubism_0019.jpg,Cubism,Unknown Artist,411,512,train
+images/Impressionism_0117.jpg,Impressionism,Unknown Artist,512,364,train
+images/Cubism_0020.jpg,Cubism,Unknown Artist,321,512,train
+images/Impressionism_0118.jpg,Impressionism,alfred-sisley,512,412,train
+images/Impressionism_0119.jpg,Impressionism,camille-pissarro,512,421,train
+images/Impressionism_0121.jpg,Impressionism,Unknown Artist,512,427,train
+images/Impressionism_0122.jpg,Impressionism,Unknown Artist,390,512,train
+images/Impressionism_0123.jpg,Impressionism,Unknown Artist,512,320,train
+images/Baroque_0039.jpg,Baroque,bartolome-esteban-murillo,352,512,train
+images/Impressionism_0126.jpg,Impressionism,nikolay-bogdanov-belsky,512,396,train
+images/Impressionism_0127.jpg,Impressionism,camille-pissarro,428,512,train
+images/Baroque_0041.jpg,Baroque,Unknown Artist,398,512,train
+images/Impressionism_0131.jpg,Impressionism,edgar-degas,394,512,train
+images/Baroque_0042.jpg,Baroque,Unknown Artist,512,300,train
+images/Impressionism_0133.jpg,Impressionism,eugene-boudin,512,355,train
+images/Impressionism_0134.jpg,Impressionism,arkhip-kuindzhi,512,274,train
+images/Baroque_0043.jpg,Baroque,Unknown Artist,428,512,train
+images/Impressionism_0135.jpg,Impressionism,william-merritt-chase,512,322,train
+images/Baroque_0044.jpg,Baroque,peter-paul-rubens,434,512,train
+images/Impressionism_0137.jpg,Impressionism,konstantin-korovin,512,346,train
+images/Baroque_0045.jpg,Baroque,frans-hals,424,512,train
+images/Baroque_0046.jpg,Baroque,Unknown Artist,454,512,train
+images/Impressionism_0139.jpg,Impressionism,camille-pissarro,512,330,train
+images/Cubism_0024.jpg,Cubism,fernand-leger,512,358,train
+images/Baroque_0047.jpg,Baroque,Unknown Artist,436,512,train
+images/Baroque_0048.jpg,Baroque,Unknown Artist,512,368,train
+images/Cubism_0025.jpg,Cubism,m.c.-escher,512,269,train
+images/Impressionism_0140.jpg,Impressionism,edouard-manet,401,512,train
+images/Cubism_0026.jpg,Cubism,fernand-leger,512,388,train
+images/Impressionism_0141.jpg,Impressionism,camille-pissarro,512,393,train
+images/Impressionism_0144.jpg,Impressionism,pierre-auguste-renoir,512,304,train
+images/Cubism_0027.jpg,Cubism,georges-braque,512,390,train
+images/Impressionism_0146.jpg,Impressionism,john-henry-twachtman,512,510,train
+images/Baroque_0049.jpg,Baroque,Unknown Artist,512,400,train
+images/Impressionism_0148.jpg,Impressionism,konstantin-korovin,512,341,train
+images/Cubism_0028.jpg,Cubism,fernand-leger,384,512,train
+images/Impressionism_0149.jpg,Impressionism,camille-pissarro,512,422,train
+images/Baroque_0050.jpg,Baroque,Unknown Artist,512,254,train
+images/Impressionism_0150.jpg,Impressionism,pierre-auguste-renoir,512,376,train
+images/Impressionism_0151.jpg,Impressionism,konstantin-korovin,512,434,train
+images/Baroque_0051.jpg,Baroque,Unknown Artist,512,333,train
+images/Impressionism_0153.jpg,Impressionism,arkhip-kuindzhi,512,314,train
+images/Baroque_0052.jpg,Baroque,Unknown Artist,512,404,train
+images/Impressionism_0154.jpg,Impressionism,henri-martin,384,512,train
+images/Baroque_0054.jpg,Baroque,peter-paul-rubens,312,512,train
+images/Baroque_0055.jpg,Baroque,bartolome-esteban-murillo,364,512,train
+images/Baroque_0056.jpg,Baroque,Unknown Artist,400,512,train
+images/Baroque_0057.jpg,Baroque,peter-paul-rubens,512,350,train
+images/Cubism_0030.jpg,Cubism,Unknown Artist,332,512,train
+images/Baroque_0058.jpg,Baroque,Unknown Artist,512,422,train
+images/Cubism_0031.jpg,Cubism,Unknown Artist,512,393,train
+images/Impressionism_0156.jpg,Impressionism,pierre-auguste-renoir,512,378,train
+images/Impressionism_0158.jpg,Impressionism,konstantin-korovin,512,384,train
+images/Impressionism_0159.jpg,Impressionism,pierre-auguste-renoir,512,437,train
+images/Impressionism_0160.jpg,Impressionism,pierre-auguste-renoir,512,316,train
+images/Cubism_0032.jpg,Cubism,Unknown Artist,512,283,train
+images/Baroque_0059.jpg,Baroque,frans-hals,153,512,train
+images/Impressionism_0161.jpg,Impressionism,alfred-sisley,512,355,train
+images/Cubism_0033.jpg,Cubism,Unknown Artist,512,343,train
+images/Impressionism_0162.jpg,Impressionism,pierre-auguste-renoir,414,512,train
+images/Baroque_0061.jpg,Baroque,Unknown Artist,341,512,train
+images/Cubism_0035.jpg,Cubism,Unknown Artist,512,423,train
+images/Impressionism_0163.jpg,Impressionism,joaquã­n-sorolla,404,512,train
+images/Cubism_0036.jpg,Cubism,Unknown Artist,375,512,train
+images/Cubism_0037.jpg,Cubism,fernand-leger,402,512,train
+images/Impressionism_0164.jpg,Impressionism,joaquã­n-sorolla,512,381,train
+images/Impressionism_0165.jpg,Impressionism,pierre-auguste-renoir,380,512,train
+images/Impressionism_0166.jpg,Impressionism,camille-pissarro,512,404,train
+images/Baroque_0062.jpg,Baroque,Unknown Artist,321,512,train
+images/Impressionism_0167.jpg,Impressionism,edgar-degas,358,512,train
+images/Baroque_0063.jpg,Baroque,Unknown Artist,309,512,train
+images/Impressionism_0168.jpg,Impressionism,william-merritt-chase,512,280,train
+images/Impressionism_0170.jpg,Impressionism,eugene-boudin,512,347,train
+images/Baroque_0064.jpg,Baroque,Unknown Artist,512,226,train
+images/Impressionism_0171.jpg,Impressionism,antoine-blanchard,512,429,train
+images/Impressionism_0172.jpg,Impressionism,pierre-auguste-renoir,395,512,train
+images/Impressionism_0173.jpg,Impressionism,alfred-sisley,512,353,train
+images/Impressionism_0174.jpg,Impressionism,william-merritt-chase,512,354,train
+images/Baroque_0065.jpg,Baroque,Unknown Artist,415,512,train
+images/Impressionism_0175.jpg,Impressionism,pierre-auguste-renoir,420,512,train
+images/Impressionism_0177.jpg,Impressionism,alfred-sisley,512,352,train
+images/Impressionism_0178.jpg,Impressionism,william-merritt-chase,368,512,train
+images/Impressionism_0179.jpg,Impressionism,pierre-auguste-renoir,512,428,train
+images/Cubism_0038.jpg,Cubism,Unknown Artist,384,512,train
+images/Impressionism_0184.jpg,Impressionism,pierre-auguste-renoir,512,401,train
+images/Impressionism_0185.jpg,Impressionism,pierre-auguste-renoir,512,356,train
+images/Impressionism_0186.jpg,Impressionism,alfred-sisley,512,366,train
+images/Impressionism_0187.jpg,Impressionism,alfred-sisley,512,344,train
+images/Impressionism_0188.jpg,Impressionism,william-merritt-chase,255,512,train
+images/Cubism_0039.jpg,Cubism,fernand-leger,375,512,train
+images/Impressionism_0189.jpg,Impressionism,edouard-manet,402,512,train
+images/Impressionism_0190.jpg,Impressionism,arkhip-kuindzhi,512,326,train
+images/Impressionism_0191.jpg,Impressionism,pierre-auguste-renoir,512,304,train
+images/Baroque_0066.jpg,Baroque,peter-paul-rubens,378,512,train
+images/Impressionism_0192.jpg,Impressionism,pierre-auguste-renoir,433,512,train
+images/Impressionism_0194.jpg,Impressionism,henri-martin,499,512,train
+images/Impressionism_0195.jpg,Impressionism,alfred-sisley,512,394,train
+images/Cubism_0041.jpg,Cubism,Unknown Artist,331,512,train
+images/Impressionism_0196.jpg,Impressionism,alfred-sisley,512,409,train
+images/Impressionism_0197.jpg,Impressionism,berthe-morisot,512,330,train
+images/Impressionism_0199.jpg,Impressionism,edgar-degas,421,512,train
+images/Baroque_0067.jpg,Baroque,bartolome-esteban-murillo,362,512,train
+images/Baroque_0068.jpg,Baroque,bartolome-esteban-murillo,385,512,train
+images/Cubism_0043.jpg,Cubism,salvador-dali,357,512,train
+images/Cubism_0044.jpg,Cubism,Unknown Artist,512,490,train
+images/Baroque_0069.jpg,Baroque,joseph-wright,402,512,train
+images/Cubism_0045.jpg,Cubism,Unknown Artist,385,512,train
+images/Cubism_0046.jpg,Cubism,Unknown Artist,512,446,train
+images/Cubism_0047.jpg,Cubism,Unknown Artist,512,322,train
+images/Cubism_0049.jpg,Cubism,Unknown Artist,356,512,train
+images/Cubism_0050.jpg,Cubism,Unknown Artist,512,423,train
+images/Cubism_0051.jpg,Cubism,Unknown Artist,512,229,train
+images/Baroque_0073.jpg,Baroque,bartolome-esteban-murillo,314,512,train
+images/Cubism_0055.jpg,Cubism,Unknown Artist,512,418,train
+images/Cubism_0056.jpg,Cubism,Unknown Artist,512,508,train
+images/Cubism_0057.jpg,Cubism,salvador-dali,344,512,train
+images/Cubism_0058.jpg,Cubism,Unknown Artist,383,512,train
+images/Cubism_0059.jpg,Cubism,Unknown Artist,512,391,train
+images/Baroque_0075.jpg,Baroque,peter-paul-rubens,330,512,train
+images/Cubism_0060.jpg,Cubism,georges-braque,420,512,train
+images/Baroque_0076.jpg,Baroque,frans-hals,331,512,train
+images/Cubism_0062.jpg,Cubism,Unknown Artist,387,512,train
+images/Baroque_0077.jpg,Baroque,frans-hals,406,512,train
+images/Cubism_0063.jpg,Cubism,fernand-leger,397,512,train
+images/Cubism_0064.jpg,Cubism,Unknown Artist,512,512,train
+images/Cubism_0065.jpg,Cubism,Unknown Artist,360,512,train
+images/Cubism_0067.jpg,Cubism,marc-chagall,360,512,train
+images/Baroque_0082.jpg,Baroque,peter-paul-rubens,433,512,train
+images/Cubism_0068.jpg,Cubism,pyotr-konchalovsky,400,512,train
+images/Cubism_0069.jpg,Cubism,henri-matisse,332,512,train
+images/Cubism_0070.jpg,Cubism,Unknown Artist,512,407,train
+images/Cubism_0071.jpg,Cubism,Unknown Artist,405,512,train
+images/Cubism_0074.jpg,Cubism,georges-braque,512,432,train
+images/Baroque_0085.jpg,Baroque,bartolome-esteban-murillo,376,512,train
+images/Cubism_0077.jpg,Cubism,fernand-leger,439,512,train
+images/Baroque_0088.jpg,Baroque,bartolome-esteban-murillo,512,289,train
+images/Baroque_0089.jpg,Baroque,frans-hals,419,512,train
+images/Cubism_0079.jpg,Cubism,ernst-ludwig-kirchner,447,512,train
+images/Baroque_0091.jpg,Baroque,bartolome-esteban-murillo,341,512,train
+images/Baroque_0094.jpg,Baroque,peter-paul-rubens,369,512,train
+images/Baroque_0095.jpg,Baroque,peter-paul-rubens,367,512,train
+images/Cubism_0081.jpg,Cubism,salvador-dali,388,512,train
+images/Baroque_0097.jpg,Baroque,frans-hals,411,512,train
+images/Baroque_0099.jpg,Baroque,bartolome-esteban-murillo,414,512,train
+images/Cubism_0082.jpg,Cubism,georges-braque,339,512,train
+images/Baroque_0101.jpg,Baroque,joseph-wright,512,432,train
+images/Baroque_0102.jpg,Baroque,peter-paul-rubens,388,512,train
+images/Baroque_0103.jpg,Baroque,frans-hals,425,512,train
+images/Baroque_0104.jpg,Baroque,peter-paul-rubens,406,512,train
+images/Baroque_0106.jpg,Baroque,frans-hals,429,512,train
+images/Baroque_0107.jpg,Baroque,peter-paul-rubens,325,512,train
+images/Baroque_0109.jpg,Baroque,peter-paul-rubens,409,512,train
+images/Cubism_0085.jpg,Cubism,fernand-leger,428,512,train
+images/Baroque_0110.jpg,Baroque,frans-hals,395,512,train
+images/Cubism_0086.jpg,Cubism,pyotr-konchalovsky,512,390,train
+images/Cubism_0087.jpg,Cubism,pyotr-konchalovsky,512,462,train
+images/Cubism_0088.jpg,Cubism,fernand-leger,323,512,train
+images/Cubism_0089.jpg,Cubism,pyotr-konchalovsky,368,512,train
+images/Baroque_0112.jpg,Baroque,bartolome-esteban-murillo,337,512,train
+images/Baroque_0113.jpg,Baroque,frans-hals,378,512,train
+images/Cubism_0092.jpg,Cubism,henri-matisse,338,512,train
+images/Cubism_0093.jpg,Cubism,fernand-leger,512,375,train
+images/Baroque_0114.jpg,Baroque,bartolome-esteban-murillo,360,512,train
+images/Cubism_0094.jpg,Cubism,pyotr-konchalovsky,512,505,train
+images/Baroque_0116.jpg,Baroque,frans-hals,512,389,train
+images/Baroque_0119.jpg,Baroque,peter-paul-rubens,512,463,train
+images/Baroque_0121.jpg,Baroque,peter-paul-rubens,512,324,train
+images/Cubism_0095.jpg,Cubism,salvador-dali,403,512,train
+images/Baroque_0128.jpg,Baroque,peter-paul-rubens,512,350,train
+images/Baroque_0129.jpg,Baroque,frans-hals,510,512,train
+images/Baroque_0131.jpg,Baroque,peter-paul-rubens,417,512,train
+images/Cubism_0096.jpg,Cubism,ernst-ludwig-kirchner,439,512,train
+images/Baroque_0136.jpg,Baroque,peter-paul-rubens,512,237,train
+images/Cubism_0097.jpg,Cubism,fernand-leger,373,512,train
+images/Baroque_0140.jpg,Baroque,frans-hals,512,460,train
+images/Cubism_0098.jpg,Cubism,fernand-leger,374,512,train
+images/Cubism_0099.jpg,Cubism,pyotr-konchalovsky,512,403,train
+images/Baroque_0143.jpg,Baroque,canaletto,512,258,train
+images/Cubism_0100.jpg,Cubism,pyotr-konchalovsky,512,405,train
+images/Baroque_0151.jpg,Baroque,bartolome-esteban-murillo,341,512,train
+images/Cubism_0101.jpg,Cubism,georges-braque,498,512,train
+images/Baroque_0153.jpg,Baroque,joseph-wright,512,384,train
+images/Baroque_0154.jpg,Baroque,peter-paul-rubens,512,344,train
+images/Baroque_0155.jpg,Baroque,frans-hals,369,512,train
+images/Baroque_0156.jpg,Baroque,peter-paul-rubens,362,512,train
+images/Baroque_0157.jpg,Baroque,peter-paul-rubens,415,512,train
+images/Cubism_0102.jpg,Cubism,ernst-ludwig-kirchner,423,512,train
+images/Baroque_0158.jpg,Baroque,peter-paul-rubens,321,512,train
+images/Baroque_0159.jpg,Baroque,peter-paul-rubens,442,512,train
+images/Cubism_0103.jpg,Cubism,marc-chagall,512,471,train
+images/Baroque_0162.jpg,Baroque,bartolome-esteban-murillo,341,512,train
+images/Baroque_0163.jpg,Baroque,bartolome-esteban-murillo,341,512,train
+images/Cubism_0104.jpg,Cubism,marc-chagall,342,512,train
+images/Baroque_0164.jpg,Baroque,frans-hals,512,439,train
+images/Cubism_0106.jpg,Cubism,pyotr-konchalovsky,447,512,train
+images/Cubism_0107.jpg,Cubism,fernand-leger,366,512,train
+images/Cubism_0108.jpg,Cubism,georges-braque,512,387,train
+images/Baroque_0168.jpg,Baroque,bartolome-esteban-murillo,382,512,train
+images/Cubism_0109.jpg,Cubism,fernand-leger,394,512,train
+images/Baroque_0169.jpg,Baroque,peter-paul-rubens,396,512,train
+images/Baroque_0170.jpg,Baroque,peter-paul-rubens,512,294,train
+images/Cubism_0110.jpg,Cubism,georges-braque,380,512,train
+images/Cubism_0111.jpg,Cubism,fernand-leger,512,401,train
+images/Cubism_0112.jpg,Cubism,georges-braque,512,391,train
+images/Baroque_0172.jpg,Baroque,peter-paul-rubens,341,512,train
+images/Baroque_0173.jpg,Baroque,peter-paul-rubens,413,512,train
+images/Cubism_0113.jpg,Cubism,pyotr-konchalovsky,407,512,train
+images/Baroque_0174.jpg,Baroque,peter-paul-rubens,512,384,train
+images/Baroque_0175.jpg,Baroque,canaletto,512,314,train
+images/Cubism_0115.jpg,Cubism,georges-braque,404,512,train
+images/Baroque_0176.jpg,Baroque,bartolome-esteban-murillo,388,512,train
+images/Cubism_0117.jpg,Cubism,georges-braque,409,512,train
+images/Baroque_0180.jpg,Baroque,frans-hals,378,512,train
+images/Baroque_0181.jpg,Baroque,frans-hals,402,512,train
+images/Baroque_0182.jpg,Baroque,peter-paul-rubens,184,512,train
+images/Baroque_0183.jpg,Baroque,peter-paul-rubens,512,345,train
+images/Cubism_0119.jpg,Cubism,fernand-leger,512,430,train
+images/Baroque_0184.jpg,Baroque,peter-paul-rubens,512,442,train
+images/Cubism_0120.jpg,Cubism,georges-braque,512,419,train
+images/Cubism_0121.jpg,Cubism,georges-braque,512,411,train
+images/Cubism_0122.jpg,Cubism,fernand-leger,512,384,train
+images/Baroque_0185.jpg,Baroque,bartolome-esteban-murillo,512,433,train
+images/Baroque_0186.jpg,Baroque,bartolome-esteban-murillo,376,512,train
+images/Baroque_0187.jpg,Baroque,peter-paul-rubens,354,512,train
+images/Cubism_0126.jpg,Cubism,m.c.-escher,512,503,train
+images/Cubism_0127.jpg,Cubism,fernand-leger,355,512,train
+images/Baroque_0188.jpg,Baroque,bartolome-esteban-murillo,512,392,train
+images/Baroque_0189.jpg,Baroque,peter-paul-rubens,291,512,train
+images/Realism_0000.jpg,Realism,Unknown Artist,512,418,train
+images/Romanticism_0000.jpg,Romanticism,Unknown Artist,512,402,train
+images/Realism_0003.jpg,Realism,Unknown Artist,405,512,train
+images/Realism_0004.jpg,Realism,Unknown Artist,337,512,train
+images/Romanticism_0003.jpg,Romanticism,Unknown Artist,512,361,train
+images/Realism_0005.jpg,Realism,gustave-courbet,512,323,train
+images/Realism_0006.jpg,Realism,Unknown Artist,420,512,train
+images/Realism_0007.jpg,Realism,Unknown Artist,512,398,train
+images/Realism_0008.jpg,Realism,thomas-eakins,512,418,train
+images/Realism_0009.jpg,Realism,konstantin-makovsky,378,512,train
+images/Romanticism_0004.jpg,Romanticism,Unknown Artist,512,342,train
+images/Romanticism_0005.jpg,Romanticism,Unknown Artist,406,512,train
+images/Romanticism_0006.jpg,Romanticism,Unknown Artist,512,401,train
+images/Romanticism_0008.jpg,Romanticism,Unknown Artist,512,366,train
+images/Romanticism_0009.jpg,Romanticism,Unknown Artist,512,339,train
+images/Romanticism_0010.jpg,Romanticism,Unknown Artist,512,416,train
+images/Romanticism_0011.jpg,Romanticism,Unknown Artist,512,356,train
+images/Realism_0012.jpg,Realism,Unknown Artist,512,436,train
+images/Romanticism_0013.jpg,Romanticism,Unknown Artist,512,329,train
+images/Realism_0013.jpg,Realism,Unknown Artist,512,386,train
+images/Realism_0014.jpg,Realism,Unknown Artist,446,512,train
+images/Romanticism_0014.jpg,Romanticism,edward-burne-jones,512,477,train
+images/Realism_0015.jpg,Realism,Unknown Artist,384,512,train
+images/Realism_0016.jpg,Realism,Unknown Artist,512,390,train
+images/Realism_0017.jpg,Realism,Unknown Artist,354,512,train
+images/Romanticism_0015.jpg,Romanticism,Unknown Artist,406,512,train
+images/Romanticism_0017.jpg,Romanticism,Unknown Artist,512,402,train
+images/Realism_0019.jpg,Realism,gustave-courbet,512,429,train
+images/Romanticism_0020.jpg,Romanticism,Unknown Artist,256,512,train
+images/Romanticism_0021.jpg,Romanticism,Unknown Artist,342,512,train
+images/Realism_0020.jpg,Realism,Unknown Artist,512,303,train
+images/Romanticism_0022.jpg,Romanticism,Unknown Artist,420,512,train
+images/Romanticism_0023.jpg,Romanticism,Unknown Artist,512,311,train
+images/Realism_0021.jpg,Realism,Unknown Artist,512,374,train
+images/Realism_0022.jpg,Realism,aleksey-savrasov,368,512,train
+images/Realism_0024.jpg,Realism,Unknown Artist,512,346,train
+images/Romanticism_0025.jpg,Romanticism,Unknown Artist,512,343,train
+images/Realism_0025.jpg,Realism,pyotr-konchalovsky,400,512,train
+images/Realism_0026.jpg,Realism,thomas-eakins,362,512,train
+images/Romanticism_0028.jpg,Romanticism,Unknown Artist,512,318,train
+images/Romanticism_0029.jpg,Romanticism,Unknown Artist,512,276,train
+images/Romanticism_0030.jpg,Romanticism,orest-kiprensky,421,512,train
+images/Romanticism_0031.jpg,Romanticism,orest-kiprensky,418,512,train
+images/Romanticism_0033.jpg,Romanticism,Unknown Artist,367,512,train
+images/Realism_0027.jpg,Realism,thomas-eakins,512,410,train
+images/Romanticism_0034.jpg,Romanticism,Unknown Artist,372,512,train
+images/Realism_0028.jpg,Realism,Unknown Artist,512,361,train
+images/Realism_0030.jpg,Realism,eugene-boudin,512,320,train
+images/Realism_0031.jpg,Realism,Unknown Artist,512,392,train
+images/Romanticism_0038.jpg,Romanticism,Unknown Artist,512,422,train
+images/Realism_0032.jpg,Realism,thomas-eakins,421,512,train
+images/Realism_0033.jpg,Realism,Unknown Artist,512,389,train
+images/Realism_0035.jpg,Realism,vincent-van-gogh,285,512,train
+images/Realism_0036.jpg,Realism,aleksey-savrasov,432,512,train
+images/Realism_0037.jpg,Realism,eugene-boudin,512,327,train
+images/Romanticism_0041.jpg,Romanticism,joseph-wright,428,512,train
+images/Romanticism_0042.jpg,Romanticism,Unknown Artist,512,337,train
+images/Realism_0038.jpg,Realism,nikolay-bogdanov-belsky,512,323,train
+images/Realism_0039.jpg,Realism,gustave-courbet,406,512,train
+images/Realism_0040.jpg,Realism,gustave-courbet,512,377,train
+images/Romanticism_0044.jpg,Romanticism,Unknown Artist,512,373,train
+images/Realism_0041.jpg,Realism,henri-fantin-latour,512,376,train
+images/Realism_0043.jpg,Realism,Unknown Artist,512,355,train
+images/Romanticism_0048.jpg,Romanticism,Unknown Artist,512,338,train
+images/Romanticism_0049.jpg,Romanticism,Unknown Artist,512,508,train
+images/Realism_0044.jpg,Realism,vasily-surikov,512,306,train
+images/Realism_0045.jpg,Realism,Unknown Artist,512,390,train
+images/Romanticism_0050.jpg,Romanticism,gustave-moreau,512,407,train
+images/Romanticism_0051.jpg,Romanticism,william-turner,512,332,train
+images/Romanticism_0053.jpg,Romanticism,joseph-wright,512,395,train
+images/Romanticism_0054.jpg,Romanticism,Unknown Artist,418,512,train
+images/Romanticism_0056.jpg,Romanticism,Unknown Artist,512,315,train
+images/Romanticism_0057.jpg,Romanticism,jan-matejko,412,512,train
+images/Realism_0047.jpg,Realism,Unknown Artist,512,233,train
+images/Realism_0048.jpg,Realism,Unknown Artist,512,356,train
+images/Realism_0049.jpg,Realism,ivan-shishkin,512,400,train
+images/Realism_0050.jpg,Realism,gustave-courbet,512,346,train
+images/Romanticism_0058.jpg,Romanticism,Unknown Artist,512,406,train
+images/Romanticism_0059.jpg,Romanticism,Unknown Artist,422,512,train
+images/Realism_0052.jpg,Realism,Unknown Artist,512,386,train
+images/Realism_0053.jpg,Realism,Unknown Artist,512,367,train
+images/Realism_0054.jpg,Realism,vasily-vereshchagin,512,405,train
+images/Romanticism_0060.jpg,Romanticism,Unknown Artist,512,383,train
+images/Realism_0055.jpg,Realism,Unknown Artist,354,512,train
+images/Romanticism_0061.jpg,Romanticism,konstantin-makovsky,420,512,train
+images/Romanticism_0062.jpg,Romanticism,francisco-goya,379,512,train
+images/Romanticism_0063.jpg,Romanticism,william-turner,512,478,train
+images/Romanticism_0064.jpg,Romanticism,Unknown Artist,512,259,train
+images/Realism_0058.jpg,Realism,Unknown Artist,512,322,train
+images/Romanticism_0067.jpg,Romanticism,konstantin-makovsky,372,512,train
+images/Realism_0060.jpg,Realism,Unknown Artist,380,512,train
+images/Realism_0061.jpg,Realism,Unknown Artist,291,512,train
+images/Romanticism_0068.jpg,Romanticism,Unknown Artist,399,512,train
+images/Romanticism_0069.jpg,Romanticism,Unknown Artist,385,512,train
+images/Realism_0065.jpg,Realism,aleksey-savrasov,512,312,train
+images/Realism_0066.jpg,Realism,thomas-eakins,298,512,train
+images/Realism_0067.jpg,Realism,Unknown Artist,373,512,train
+images/Romanticism_0070.jpg,Romanticism,Unknown Artist,512,343,train
+images/Romanticism_0071.jpg,Romanticism,konstantin-makovsky,425,512,train
+images/Realism_0068.jpg,Realism,Unknown Artist,512,318,train
+images/Realism_0069.jpg,Realism,Unknown Artist,512,298,train
+images/Realism_0070.jpg,Realism,Unknown Artist,512,361,train
+images/Romanticism_0072.jpg,Romanticism,Unknown Artist,512,315,train
+images/Realism_0071.jpg,Realism,vincent-van-gogh,303,512,train
+images/Realism_0072.jpg,Realism,pyotr-konchalovsky,512,401,train
+images/Romanticism_0074.jpg,Romanticism,Unknown Artist,392,512,train
+images/Romanticism_0075.jpg,Romanticism,Unknown Artist,239,512,train
+images/Realism_0073.jpg,Realism,Unknown Artist,512,320,train
+images/Romanticism_0076.jpg,Romanticism,Unknown Artist,512,389,train
+images/Romanticism_0077.jpg,Romanticism,Unknown Artist,512,271,train
+images/Realism_0074.jpg,Realism,vasily-perov,512,439,train
+images/Romanticism_0078.jpg,Romanticism,konstantin-makovsky,385,512,train
+images/Romanticism_0079.jpg,Romanticism,gustave-dore,407,512,train
+images/Realism_0075.jpg,Realism,vincent-van-gogh,295,512,train
+images/Realism_0076.jpg,Realism,Unknown Artist,512,270,train
+images/Realism_0077.jpg,Realism,Unknown Artist,375,512,train
+images/Romanticism_0080.jpg,Romanticism,francisco-goya,289,512,train
+images/Realism_0079.jpg,Realism,Unknown Artist,429,512,train
+images/Romanticism_0082.jpg,Romanticism,eugene-delacroix,512,390,train
+images/Romanticism_0083.jpg,Romanticism,eugene-delacroix,512,393,train
+images/Realism_0081.jpg,Realism,pyotr-konchalovsky,512,389,train
+images/Realism_0082.jpg,Realism,gustave-courbet,512,393,train
+images/Realism_0083.jpg,Realism,Unknown Artist,372,512,train
+images/Realism_0084.jpg,Realism,Unknown Artist,512,320,train
+images/Realism_0085.jpg,Realism,Unknown Artist,365,512,train
+images/Realism_0086.jpg,Realism,ilya-repin,322,512,train
+images/Realism_0087.jpg,Realism,Unknown Artist,512,415,train
+images/Realism_0088.jpg,Realism,ivan-shishkin,376,512,train
+images/Realism_0091.jpg,Realism,Unknown Artist,512,280,train
+images/Romanticism_0086.jpg,Romanticism,joseph-wright,512,431,train
+images/Realism_0092.jpg,Realism,vincent-van-gogh,312,512,train
+images/Realism_0093.jpg,Realism,gustave-courbet,512,401,train
+images/Realism_0094.jpg,Realism,aleksey-savrasov,512,400,train
+images/Realism_0097.jpg,Realism,nikolay-bogdanov-belsky,356,512,train
+images/Realism_0100.jpg,Realism,ilya-repin,348,512,train
+images/Romanticism_0091.jpg,Romanticism,gustave-dore,383,512,train
+images/Romanticism_0093.jpg,Romanticism,francisco-goya,404,512,train
+images/Realism_0103.jpg,Realism,vasily-surikov,512,393,train
+images/Romanticism_0094.jpg,Romanticism,konstantin-makovsky,390,512,train
+images/Romanticism_0095.jpg,Romanticism,orest-kiprensky,405,512,train
+images/Romanticism_0096.jpg,Romanticism,orest-kiprensky,512,327,train
+images/Realism_0108.jpg,Realism,boris-kustodiev,280,512,train
+images/Realism_0109.jpg,Realism,ilya-repin,512,370,train
+images/Romanticism_0097.jpg,Romanticism,sir-lawrence-alma-tadema,324,512,train
+images/Romanticism_0098.jpg,Romanticism,jan-matejko,386,512,train
+images/Realism_0112.jpg,Realism,aleksey-savrasov,512,406,train
+images/Romanticism_0100.jpg,Romanticism,orest-kiprensky,397,512,train
+images/Romanticism_0101.jpg,Romanticism,eugene-delacroix,512,422,train
+images/Realism_0116.jpg,Realism,arkhip-kuindzhi,512,370,train
+images/Romanticism_0102.jpg,Romanticism,sir-lawrence-alma-tadema,257,512,train
+images/Realism_0118.jpg,Realism,vincent-van-gogh,412,512,train
+images/Realism_0121.jpg,Realism,gustave-courbet,512,368,train
+images/Romanticism_0104.jpg,Romanticism,sir-lawrence-alma-tadema,386,512,train
+images/Realism_0123.jpg,Realism,thomas-eakins,419,512,train
+images/Romanticism_0106.jpg,Romanticism,eugene-delacroix,330,512,train
+images/Realism_0124.jpg,Realism,camille-pissarro,409,512,train
+images/Realism_0125.jpg,Realism,vincent-van-gogh,512,402,train
+images/Romanticism_0109.jpg,Romanticism,konstantin-makovsky,316,512,train
+images/Romanticism_0110.jpg,Romanticism,konstantin-makovsky,328,512,train
+images/Realism_0126.jpg,Realism,ivan-shishkin,512,374,train
+images/Realism_0127.jpg,Realism,thomas-eakins,422,512,train
+images/Realism_0128.jpg,Realism,thomas-eakins,512,377,train
+images/Realism_0130.jpg,Realism,edouard-manet,371,512,train
+images/Realism_0131.jpg,Realism,thomas-eakins,378,512,train
+images/Realism_0132.jpg,Realism,gustave-courbet,355,512,train
+images/Romanticism_0117.jpg,Romanticism,konstantin-makovsky,349,512,train
+images/Realism_0135.jpg,Realism,gustave-courbet,512,391,train
+images/Realism_0136.jpg,Realism,ferdinand-hodler,512,315,train
+images/Realism_0137.jpg,Realism,gustave-courbet,512,424,train
+images/Realism_0138.jpg,Realism,aleksey-savrasov,389,512,train
+images/Realism_0139.jpg,Realism,nikolay-bogdanov-belsky,428,512,train
+images/Realism_0140.jpg,Realism,vasily-surikov,392,512,train
+images/Realism_0141.jpg,Realism,vincent-van-gogh,322,512,train
+images/Realism_0142.jpg,Realism,ivan-shishkin,512,407,train
+images/Romanticism_0121.jpg,Romanticism,william-turner,512,425,train
+images/Realism_0145.jpg,Realism,vincent-van-gogh,512,361,train
+images/Realism_0146.jpg,Realism,pyotr-konchalovsky,512,415,train
+images/Realism_0148.jpg,Realism,edouard-manet,512,380,train
+images/Realism_0149.jpg,Realism,henri-fantin-latour,375,512,train
+images/Romanticism_0123.jpg,Romanticism,francisco-goya,326,512,train
+images/Realism_0151.jpg,Realism,ilya-repin,394,512,train
+images/Realism_0153.jpg,Realism,thomas-eakins,425,512,train
+images/Romanticism_0127.jpg,Romanticism,edward-burne-jones,512,313,train
+images/Romanticism_0129.jpg,Romanticism,sir-lawrence-alma-tadema,476,512,train
+images/Realism_0155.jpg,Realism,thomas-eakins,407,512,train
+images/Romanticism_0130.jpg,Romanticism,joseph-wright,417,512,train
+images/Realism_0157.jpg,Realism,thomas-eakins,415,512,train
+images/Romanticism_0131.jpg,Romanticism,konstantin-makovsky,342,512,train
+images/Romanticism_0132.jpg,Romanticism,joseph-wright,400,512,train
+images/Romanticism_0133.jpg,Romanticism,konstantin-makovsky,399,512,train
+images/Realism_0158.jpg,Realism,vincent-van-gogh,512,370,train
+images/Realism_0159.jpg,Realism,boris-kustodiev,512,245,train
+images/Realism_0160.jpg,Realism,vasily-vereshchagin,512,400,train
+images/Romanticism_0134.jpg,Romanticism,william-turner,512,346,train
+images/Romanticism_0135.jpg,Romanticism,gustave-dore,385,512,train
+images/Romanticism_0136.jpg,Romanticism,konstantin-makovsky,412,512,train
+images/Realism_0162.jpg,Realism,vasily-vereshchagin,375,512,train
+images/Romanticism_0137.jpg,Romanticism,sir-lawrence-alma-tadema,341,512,train
+images/Realism_0163.jpg,Realism,m.c.-escher,512,398,train
+images/Romanticism_0139.jpg,Romanticism,sir-lawrence-alma-tadema,258,512,train
+images/Romanticism_0140.jpg,Romanticism,gustave-dore,404,512,train
+images/Realism_0164.jpg,Realism,camille-pissarro,512,389,train
+images/Romanticism_0141.jpg,Romanticism,francisco-goya,373,512,train
+images/Romanticism_0142.jpg,Romanticism,konstantin-makovsky,386,512,train
+images/Romanticism_0144.jpg,Romanticism,gustave-dore,512,458,train
+images/Realism_0167.jpg,Realism,thomas-eakins,425,512,train
+images/Realism_0168.jpg,Realism,aleksey-savrasov,512,330,train
+images/Realism_0169.jpg,Realism,ilya-repin,389,512,train
+images/Realism_0171.jpg,Realism,ilya-repin,276,512,train
+images/Realism_0173.jpg,Realism,vincent-van-gogh,512,380,train
+images/Realism_0174.jpg,Realism,vasily-surikov,512,365,train
+images/Romanticism_0148.jpg,Romanticism,jan-matejko,384,512,train
+images/Realism_0176.jpg,Realism,vasily-surikov,395,512,train
+images/Realism_0178.jpg,Realism,gustave-courbet,385,512,train
+images/Realism_0179.jpg,Realism,pyotr-konchalovsky,512,439,train
+images/Romanticism_0150.jpg,Romanticism,william-turner,512,377,train
+images/Romanticism_0151.jpg,Romanticism,jan-matejko,383,512,train
+images/Realism_0182.jpg,Realism,koloman-moser,362,512,train
+images/Realism_0184.jpg,Realism,aleksey-savrasov,512,388,train
+images/Realism_0185.jpg,Realism,salvador-dali,373,512,train
+images/Realism_0187.jpg,Realism,nikolay-bogdanov-belsky,512,403,train
+images/Realism_0188.jpg,Realism,pyotr-konchalovsky,512,406,train
+images/Romanticism_0154.jpg,Romanticism,joseph-wright,512,369,train
+images/Realism_0189.jpg,Realism,vincent-van-gogh,512,330,train
+images/Realism_0190.jpg,Realism,henri-fantin-latour,412,512,train
+images/Realism_0191.jpg,Realism,gustave-courbet,512,427,train
+images/Realism_0193.jpg,Realism,konstantin-makovsky,381,512,train
+images/Realism_0194.jpg,Realism,thomas-eakins,434,512,train
+images/Realism_0195.jpg,Realism,salvador-dali,512,340,train
+images/Romanticism_0155.jpg,Romanticism,konstantin-makovsky,359,512,train
+images/Realism_0197.jpg,Realism,ferdinand-hodler,369,512,train
+images/Realism_0198.jpg,Realism,eugene-boudin,512,318,train
+images/Romanticism_0156.jpg,Romanticism,sir-lawrence-alma-tadema,373,512,train
+images/Realism_0199.jpg,Realism,konstantin-makovsky,258,512,train
+images/Romanticism_0157.jpg,Romanticism,william-turner,512,308,train
+images/Romanticism_0158.jpg,Romanticism,william-turner,512,329,train
+images/Romanticism_0160.jpg,Romanticism,jan-matejko,512,431,train
+images/Romanticism_0161.jpg,Romanticism,william-turner,512,336,train
+images/Romanticism_0162.jpg,Romanticism,francisco-goya,390,512,train
+images/Romanticism_0163.jpg,Romanticism,jan-matejko,512,277,train
+images/Romanticism_0164.jpg,Romanticism,konstantin-makovsky,396,512,train
+images/Romanticism_0165.jpg,Romanticism,gustave-dore,387,512,train
+images/Romanticism_0169.jpg,Romanticism,gustave-dore,387,512,train
+images/Romanticism_0170.jpg,Romanticism,francisco-goya,305,512,train
+images/Romanticism_0171.jpg,Romanticism,gustave-dore,512,447,train
+images/Romanticism_0172.jpg,Romanticism,konstantin-makovsky,310,512,train
+images/Romanticism_0174.jpg,Romanticism,william-turner,512,327,train
+images/Romanticism_0175.jpg,Romanticism,francisco-goya,354,512,train
+images/Romanticism_0176.jpg,Romanticism,sir-lawrence-alma-tadema,362,512,train
+images/Romanticism_0178.jpg,Romanticism,francisco-goya,434,512,train
+images/Romanticism_0179.jpg,Romanticism,francisco-goya,324,512,train
+images/Romanticism_0182.jpg,Romanticism,gustave-dore,386,512,train
+images/Romanticism_0183.jpg,Romanticism,edward-burne-jones,512,400,train
+images/Romanticism_0184.jpg,Romanticism,joseph-wright,386,512,train
+images/Romanticism_0185.jpg,Romanticism,konstantin-makovsky,512,368,train
+images/Romanticism_0186.jpg,Romanticism,konstantin-makovsky,434,512,train
+images/Romanticism_0187.jpg,Romanticism,gustave-dore,398,512,train
+images/Romanticism_0188.jpg,Romanticism,gustave-dore,400,512,train
+images/Romanticism_0190.jpg,Romanticism,gustave-moreau,397,512,train
+images/Romanticism_0191.jpg,Romanticism,william-turner,512,259,train
+images/Romanticism_0192.jpg,Romanticism,francisco-goya,512,311,train
+images/Romanticism_0193.jpg,Romanticism,francisco-goya,512,339,train
+images/Romanticism_0194.jpg,Romanticism,gustave-dore,389,512,train
+images/Romanticism_0195.jpg,Romanticism,william-turner,512,352,train
+images/Romanticism_0196.jpg,Romanticism,gustave-dore,360,512,train
+images/Romanticism_0197.jpg,Romanticism,joseph-wright,512,363,train
+images/Romanticism_0198.jpg,Romanticism,konstantin-makovsky,430,512,train
+images/Impressionism_0005.jpg,Impressionism,valentin-serov,512,371,val
+images/Impressionism_0014.jpg,Impressionism,mary-cassatt,512,379,val
+images/Impressionism_0018.jpg,Impressionism,giovanni-boldini,323,512,val
+images/Cubism_0002.jpg,Cubism,paul-cezanne,512,397,val
+images/Impressionism_0034.jpg,Impressionism,paul-cezanne,424,512,val
+images/Impressionism_0037.jpg,Impressionism,paul-cezanne,512,426,val
+images/Impressionism_0038.jpg,Impressionism,paul-cezanne,512,423,val
+images/Impressionism_0046.jpg,Impressionism,james-mcneill-whistler,280,512,val
+images/Cubism_0004.jpg,Cubism,paul-cezanne,403,512,val
+images/Impressionism_0053.jpg,Impressionism,paul-cezanne,412,512,val
+images/Impressionism_0054.jpg,Impressionism,paul-cezanne,512,426,val
+images/Impressionism_0057.jpg,Impressionism,paul-cezanne,512,412,val
+images/Impressionism_0066.jpg,Impressionism,mary-cassatt,512,409,val
+images/Impressionism_0069.jpg,Impressionism,mary-cassatt,385,512,val
+images/Impressionism_0080.jpg,Impressionism,childe-hassam,512,389,val
+images/Impressionism_0081.jpg,Impressionism,paul-cezanne,512,409,val
+images/Impressionism_0095.jpg,Impressionism,mary-cassatt,433,512,val
+images/Impressionism_0100.jpg,Impressionism,childe-hassam,360,512,val
+images/Impressionism_0102.jpg,Impressionism,childe-hassam,416,512,val
+images/Impressionism_0103.jpg,Impressionism,paul-cezanne,408,512,val
+images/Impressionism_0104.jpg,Impressionism,childe-hassam,512,379,val
+images/Cubism_0021.jpg,Cubism,paul-cezanne,512,401,val
+images/Impressionism_0125.jpg,Impressionism,childe-hassam,512,433,val
+images/Cubism_0022.jpg,Cubism,paul-cezanne,512,337,val
+images/Impressionism_0128.jpg,Impressionism,childe-hassam,512,396,val
+images/Impressionism_0129.jpg,Impressionism,giovanni-boldini,512,392,val
+images/Impressionism_0132.jpg,Impressionism,mary-cassatt,512,429,val
+images/Cubism_0023.jpg,Cubism,paul-cezanne,400,512,val
+images/Impressionism_0138.jpg,Impressionism,giovanni-boldini,408,512,val
+images/Impressionism_0143.jpg,Impressionism,childe-hassam,512,493,val
+images/Impressionism_0145.jpg,Impressionism,valentin-serov,368,512,val
+images/Impressionism_0147.jpg,Impressionism,paul-cezanne,391,512,val
+images/Impressionism_0152.jpg,Impressionism,childe-hassam,341,512,val
+images/Cubism_0029.jpg,Cubism,paul-cezanne,418,512,val
+images/Cubism_0034.jpg,Cubism,paul-cezanne,409,512,val
+images/Impressionism_0169.jpg,Impressionism,paul-cezanne,512,386,val
+images/Impressionism_0176.jpg,Impressionism,paul-cezanne,337,512,val
+images/Impressionism_0180.jpg,Impressionism,paul-cezanne,512,385,val
+images/Impressionism_0198.jpg,Impressionism,paul-cezanne,392,512,val
+images/Cubism_0042.jpg,Cubism,paul-cezanne,512,297,val
+images/Cubism_0048.jpg,Cubism,paul-cezanne,512,412,val
+images/Cubism_0052.jpg,Cubism,paul-cezanne,512,428,val
+images/Cubism_0053.jpg,Cubism,paul-cezanne,390,512,val
+images/Baroque_0074.jpg,Baroque,anthony-van-dyck,427,512,val
+images/Baroque_0080.jpg,Baroque,anthony-van-dyck,512,394,val
+images/Baroque_0081.jpg,Baroque,anthony-van-dyck,315,512,val
+images/Cubism_0066.jpg,Cubism,paul-cezanne,512,442,val
+images/Baroque_0083.jpg,Baroque,anthony-van-dyck,390,512,val
+images/Cubism_0072.jpg,Cubism,paul-cezanne,366,512,val
+images/Cubism_0073.jpg,Cubism,paul-cezanne,393,512,val
+images/Cubism_0075.jpg,Cubism,paul-cezanne,512,305,val
+images/Baroque_0084.jpg,Baroque,anthony-van-dyck,361,512,val
+images/Baroque_0087.jpg,Baroque,anthony-van-dyck,301,512,val
+images/Cubism_0078.jpg,Cubism,paul-cezanne,512,414,val
+images/Baroque_0096.jpg,Baroque,anthony-van-dyck,357,512,val
+images/Baroque_0100.jpg,Baroque,anthony-van-dyck,374,512,val
+images/Baroque_0105.jpg,Baroque,anthony-van-dyck,403,512,val
+images/Baroque_0108.jpg,Baroque,jacob-jordaens,512,389,val
+images/Cubism_0090.jpg,Cubism,paul-cezanne,512,406,val
+images/Baroque_0125.jpg,Baroque,anthony-van-dyck,403,512,val
+images/Baroque_0126.jpg,Baroque,anthony-van-dyck,347,512,val
+images/Baroque_0132.jpg,Baroque,jacob-jordaens,334,512,val
+images/Baroque_0134.jpg,Baroque,jacob-jordaens,512,395,val
+images/Baroque_0138.jpg,Baroque,jacob-jordaens,512,372,val
+images/Baroque_0139.jpg,Baroque,jacob-jordaens,512,457,val
+images/Baroque_0144.jpg,Baroque,anthony-van-dyck,429,512,val
+images/Baroque_0160.jpg,Baroque,anthony-van-dyck,512,425,val
+images/Baroque_0161.jpg,Baroque,anthony-van-dyck,509,512,val
+images/Baroque_0165.jpg,Baroque,jacob-jordaens,433,512,val
+images/Baroque_0166.jpg,Baroque,anthony-van-dyck,293,512,val
+images/Baroque_0167.jpg,Baroque,jacob-jordaens,388,512,val
+images/Baroque_0171.jpg,Baroque,anthony-van-dyck,381,512,val
+images/Baroque_0177.jpg,Baroque,anthony-van-dyck,386,512,val
+images/Baroque_0178.jpg,Baroque,jacob-jordaens,341,512,val
+images/Baroque_0179.jpg,Baroque,jacob-jordaens,512,459,val
+images/Cubism_0118.jpg,Cubism,paul-cezanne,512,399,val
+images/Cubism_0123.jpg,Cubism,paul-cezanne,340,512,val
+images/Romanticism_0001.jpg,Romanticism,paul-cezanne,512,387,val
+images/Romanticism_0002.jpg,Romanticism,paul-cezanne,512,369,val
+images/Realism_0010.jpg,Realism,vasily-polenov,512,217,val
+images/Romanticism_0007.jpg,Romanticism,paul-cezanne,512,478,val
+images/Romanticism_0018.jpg,Romanticism,paul-cezanne,512,339,val
+images/Romanticism_0027.jpg,Romanticism,paul-cezanne,400,512,val
+images/Romanticism_0032.jpg,Romanticism,paul-cezanne,438,512,val
+images/Romanticism_0035.jpg,Romanticism,paul-cezanne,346,512,val
+images/Romanticism_0039.jpg,Romanticism,paul-cezanne,404,512,val
+images/Romanticism_0043.jpg,Romanticism,paul-cezanne,366,512,val
+images/Romanticism_0045.jpg,Romanticism,paul-cezanne,512,367,val
+images/Romanticism_0046.jpg,Romanticism,paul-cezanne,512,382,val
+images/Romanticism_0047.jpg,Romanticism,paul-cezanne,512,402,val
+images/Romanticism_0052.jpg,Romanticism,paul-cezanne,512,504,val
+images/Romanticism_0055.jpg,Romanticism,paul-cezanne,388,512,val
+images/Realism_0051.jpg,Realism,camille-corot,512,384,val
+images/Realism_0056.jpg,Realism,camille-corot,512,421,val
+images/Romanticism_0065.jpg,Romanticism,paul-cezanne,394,512,val
+images/Romanticism_0066.jpg,Romanticism,camille-corot,512,338,val
+images/Realism_0062.jpg,Realism,vasily-polenov,512,344,val
+images/Realism_0064.jpg,Realism,vasily-polenov,512,273,val
+images/Romanticism_0073.jpg,Romanticism,paul-cezanne,421,512,val
+images/Realism_0080.jpg,Realism,vasily-polenov,272,512,val
+images/Romanticism_0084.jpg,Romanticism,paul-cezanne,512,369,val
+images/Romanticism_0085.jpg,Romanticism,paul-cezanne,299,512,val
+images/Romanticism_0090.jpg,Romanticism,paul-cezanne,512,335,val
+images/Realism_0098.jpg,Realism,vasily-polenov,512,289,val
+images/Realism_0101.jpg,Realism,ivan-kramskoy,512,376,val
+images/Realism_0102.jpg,Realism,camille-corot,512,399,val
+images/Realism_0105.jpg,Realism,valentin-serov,512,265,val
+images/Realism_0106.jpg,Realism,ivan-kramskoy,512,336,val
+images/Romanticism_0099.jpg,Romanticism,paul-cezanne,512,357,val
+images/Realism_0110.jpg,Realism,mary-cassatt,437,512,val
+images/Realism_0111.jpg,Realism,camille-corot,512,417,val
+images/Realism_0113.jpg,Realism,camille-corot,408,512,val
+images/Realism_0114.jpg,Realism,camille-corot,512,351,val
+images/Realism_0115.jpg,Realism,camille-corot,512,348,val
+images/Realism_0117.jpg,Realism,camille-corot,394,512,val
+images/Realism_0119.jpg,Realism,camille-corot,512,387,val
+images/Realism_0120.jpg,Realism,ivan-kramskoy,424,512,val
+images/Romanticism_0107.jpg,Romanticism,paul-cezanne,174,512,val
+images/Romanticism_0108.jpg,Romanticism,paul-cezanne,512,431,val
+images/Romanticism_0111.jpg,Romanticism,paul-cezanne,424,512,val
+images/Romanticism_0112.jpg,Romanticism,paul-cezanne,512,315,val
+images/Romanticism_0113.jpg,Romanticism,paul-cezanne,422,512,val
+images/Romanticism_0114.jpg,Romanticism,paul-cezanne,512,419,val
+images/Realism_0133.jpg,Realism,vasily-polenov,512,482,val
+images/Romanticism_0115.jpg,Romanticism,paul-cezanne,411,512,val
+images/Realism_0134.jpg,Realism,vasily-polenov,512,287,val
+images/Romanticism_0116.jpg,Romanticism,paul-cezanne,393,512,val
+images/Romanticism_0118.jpg,Romanticism,paul-cezanne,512,387,val
+images/Romanticism_0119.jpg,Romanticism,paul-cezanne,168,512,val
+images/Romanticism_0120.jpg,Romanticism,paul-cezanne,373,512,val
+images/Romanticism_0122.jpg,Romanticism,paul-cezanne,512,389,val
+images/Realism_0143.jpg,Realism,camille-corot,512,374,val
+images/Realism_0144.jpg,Realism,vasily-polenov,512,207,val
+images/Realism_0147.jpg,Realism,vasily-polenov,356,512,val
+images/Romanticism_0124.jpg,Romanticism,paul-cezanne,512,391,val
+images/Realism_0152.jpg,Realism,camille-corot,512,380,val
+images/Realism_0154.jpg,Realism,camille-corot,512,378,val
+images/Romanticism_0128.jpg,Romanticism,paul-cezanne,512,385,val
+images/Realism_0165.jpg,Realism,giovanni-boldini,478,512,val
+images/Romanticism_0143.jpg,Romanticism,paul-cezanne,512,374,val
+images/Realism_0166.jpg,Realism,ivan-kramskoy,429,512,val
+images/Romanticism_0145.jpg,Romanticism,paul-cezanne,512,409,val
+images/Realism_0175.jpg,Realism,valentin-serov,353,512,val
+images/Romanticism_0152.jpg,Romanticism,paul-cezanne,430,512,val
+images/Romanticism_0153.jpg,Romanticism,paul-cezanne,512,387,val
+images/Realism_0186.jpg,Realism,camille-corot,512,361,val
+images/Realism_0192.jpg,Realism,giovanni-boldini,260,512,val
+images/Romanticism_0166.jpg,Romanticism,paul-cezanne,512,241,val
+images/Romanticism_0168.jpg,Romanticism,paul-cezanne,364,512,val
+images/Impressionism_0001.jpg,Impressionism,paul-gauguin,511,512,test
+images/Impressionism_0007.jpg,Impressionism,gustave-caillebotte,512,417,test
+images/Impressionism_0015.jpg,Impressionism,james-tissot,512,431,test
+images/Impressionism_0016.jpg,Impressionism,claude-monet,512,429,test
+images/Impressionism_0020.jpg,Impressionism,john-singer-sargent,374,512,test
+images/Impressionism_0023.jpg,Impressionism,claude-monet,512,337,test
+images/Baroque_0011.jpg,Baroque,rembrandt,400,512,test
+images/Impressionism_0039.jpg,Impressionism,claude-monet,512,365,test
+images/Impressionism_0042.jpg,Impressionism,isaac-levitan,466,512,test
+images/Impressionism_0044.jpg,Impressionism,gustave-caillebotte,512,325,test
+images/Impressionism_0047.jpg,Impressionism,claude-monet,512,320,test
+images/Impressionism_0050.jpg,Impressionism,claude-monet,512,415,test
+images/Impressionism_0076.jpg,Impressionism,claude-monet,512,371,test
+images/Baroque_0025.jpg,Baroque,rembrandt,400,512,test
+images/Impressionism_0084.jpg,Impressionism,gustave-caillebotte,383,512,test
+images/Impressionism_0085.jpg,Impressionism,john-singer-sargent,512,389,test
+images/Impressionism_0087.jpg,Impressionism,gustave-caillebotte,512,359,test
+images/Impressionism_0091.jpg,Impressionism,maurice-prendergast,340,512,test
+images/Impressionism_0094.jpg,Impressionism,james-tissot,512,416,test
+images/Impressionism_0101.jpg,Impressionism,gustave-caillebotte,378,512,test
+images/Impressionism_0105.jpg,Impressionism,john-singer-sargent,512,405,test
+images/Baroque_0029.jpg,Baroque,rembrandt,512,295,test
+images/Impressionism_0113.jpg,Impressionism,john-singer-sargent,423,512,test
+images/Impressionism_0116.jpg,Impressionism,paul-gauguin,512,332,test
+images/Baroque_0037.jpg,Baroque,rembrandt,512,347,test
+images/Impressionism_0120.jpg,Impressionism,isaac-levitan,512,298,test
+images/Baroque_0038.jpg,Baroque,rembrandt,376,512,test
+images/Impressionism_0124.jpg,Impressionism,claude-monet,512,356,test
+images/Baroque_0040.jpg,Baroque,rembrandt,321,512,test
+images/Impressionism_0130.jpg,Impressionism,claude-monet,512,375,test
+images/Impressionism_0136.jpg,Impressionism,maurice-prendergast,512,273,test
+images/Impressionism_0142.jpg,Impressionism,paul-gauguin,512,407,test
+images/Baroque_0053.jpg,Baroque,rembrandt,512,359,test
+images/Impressionism_0155.jpg,Impressionism,gustave-caillebotte,512,428,test
+images/Impressionism_0157.jpg,Impressionism,gustave-caillebotte,512,394,test
+images/Baroque_0060.jpg,Baroque,rembrandt,361,512,test
+images/Impressionism_0181.jpg,Impressionism,maxime-maufra,512,370,test
+images/Impressionism_0182.jpg,Impressionism,gustave-caillebotte,409,512,test
+images/Impressionism_0183.jpg,Impressionism,claude-monet,512,409,test
+images/Cubism_0040.jpg,Cubism,juan-gris,393,512,test
+images/Impressionism_0193.jpg,Impressionism,paul-gauguin,512,421,test
+images/Baroque_0070.jpg,Baroque,rembrandt,427,512,test
+images/Baroque_0071.jpg,Baroque,rembrandt,320,512,test
+images/Baroque_0072.jpg,Baroque,rembrandt,379,512,test
+images/Cubism_0054.jpg,Cubism,pablo-picasso,512,412,test
+images/Cubism_0061.jpg,Cubism,pablo-picasso,402,512,test
+images/Baroque_0078.jpg,Baroque,rembrandt,318,512,test
+images/Baroque_0079.jpg,Baroque,rembrandt,414,512,test
+images/Cubism_0076.jpg,Cubism,pablo-picasso,512,395,test
+images/Baroque_0086.jpg,Baroque,rembrandt,512,388,test
+images/Baroque_0090.jpg,Baroque,rembrandt,512,392,test
+images/Baroque_0092.jpg,Baroque,rembrandt,382,512,test
+images/Baroque_0093.jpg,Baroque,rembrandt,385,512,test
+images/Cubism_0080.jpg,Cubism,pablo-picasso,512,342,test
+images/Baroque_0098.jpg,Baroque,rembrandt,405,512,test
+images/Cubism_0083.jpg,Cubism,pablo-picasso,358,512,test
+images/Cubism_0084.jpg,Cubism,juan-gris,336,512,test
+images/Baroque_0111.jpg,Baroque,rembrandt,478,512,test
+images/Cubism_0091.jpg,Cubism,raoul-dufy,370,512,test
+images/Baroque_0115.jpg,Baroque,rembrandt,411,512,test
+images/Baroque_0117.jpg,Baroque,rembrandt,512,352,test
+images/Baroque_0118.jpg,Baroque,rembrandt,479,512,test
+images/Baroque_0120.jpg,Baroque,rembrandt,419,512,test
+images/Baroque_0122.jpg,Baroque,rembrandt,412,512,test
+images/Baroque_0123.jpg,Baroque,rembrandt,512,315,test
+images/Baroque_0124.jpg,Baroque,rembrandt,512,384,test
+images/Baroque_0127.jpg,Baroque,rembrandt,409,512,test
+images/Baroque_0130.jpg,Baroque,rembrandt,429,512,test
+images/Baroque_0133.jpg,Baroque,rembrandt,413,512,test
+images/Baroque_0135.jpg,Baroque,rembrandt,512,420,test
+images/Baroque_0137.jpg,Baroque,rembrandt,512,438,test
+images/Baroque_0141.jpg,Baroque,rembrandt,407,512,test
+images/Baroque_0142.jpg,Baroque,rembrandt,418,512,test
+images/Baroque_0145.jpg,Baroque,rembrandt,512,342,test
+images/Baroque_0146.jpg,Baroque,rembrandt,413,512,test
+images/Baroque_0147.jpg,Baroque,rembrandt,512,327,test
+images/Baroque_0148.jpg,Baroque,rembrandt,415,512,test
+images/Baroque_0149.jpg,Baroque,rembrandt,413,512,test
+images/Baroque_0150.jpg,Baroque,rembrandt,436,512,test
+images/Baroque_0152.jpg,Baroque,rembrandt,361,512,test
+images/Cubism_0105.jpg,Cubism,pablo-picasso,512,379,test
+images/Cubism_0114.jpg,Cubism,pablo-picasso,409,512,test
+images/Cubism_0116.jpg,Cubism,pablo-picasso,512,458,test
+images/Cubism_0124.jpg,Cubism,juan-gris,383,512,test
+images/Cubism_0125.jpg,Cubism,raoul-dufy,417,512,test
+images/Cubism_0128.jpg,Cubism,juan-gris,512,428,test
+images/Cubism_0129.jpg,Cubism,pablo-picasso,407,512,test
+images/Cubism_0130.jpg,Cubism,pablo-picasso,315,512,test
+images/Realism_0001.jpg,Realism,viktor-vasnetsov,355,512,test
+images/Realism_0002.jpg,Realism,isaac-levitan,394,512,test
+images/Realism_0011.jpg,Realism,viktor-vasnetsov,393,512,test
+images/Romanticism_0012.jpg,Romanticism,ivan-aivazovsky,512,413,test
+images/Realism_0018.jpg,Realism,isaac-levitan,375,512,test
+images/Romanticism_0016.jpg,Romanticism,karl-bryullov,396,512,test
+images/Romanticism_0019.jpg,Romanticism,ivan-aivazovsky,512,323,test
+images/Romanticism_0024.jpg,Romanticism,ivan-aivazovsky,512,325,test
+images/Realism_0023.jpg,Realism,james-tissot,512,416,test
+images/Romanticism_0026.jpg,Romanticism,karl-bryullov,398,512,test
+images/Realism_0029.jpg,Realism,john-singer-sargent,372,512,test
+images/Romanticism_0036.jpg,Romanticism,karl-bryullov,363,512,test
+images/Romanticism_0037.jpg,Romanticism,dante-gabriel-rossetti,400,512,test
+images/Romanticism_0040.jpg,Romanticism,ivan-aivazovsky,512,341,test
+images/Realism_0034.jpg,Realism,isaac-levitan,512,327,test
+images/Realism_0042.jpg,Realism,isaac-levitan,512,354,test
+images/Realism_0046.jpg,Realism,james-tissot,512,335,test
+images/Realism_0057.jpg,Realism,john-singer-sargent,383,512,test
+images/Realism_0059.jpg,Realism,isaac-levitan,512,328,test
+images/Realism_0063.jpg,Realism,james-tissot,340,512,test
+images/Romanticism_0081.jpg,Romanticism,viktor-vasnetsov,268,512,test
+images/Realism_0078.jpg,Realism,isaac-levitan,512,334,test
+images/Realism_0089.jpg,Realism,james-tissot,365,512,test
+images/Realism_0090.jpg,Realism,isaac-levitan,512,364,test
+images/Romanticism_0087.jpg,Romanticism,ivan-aivazovsky,512,422,test
+images/Realism_0095.jpg,Realism,isaac-levitan,512,293,test
+images/Romanticism_0088.jpg,Romanticism,dante-gabriel-rossetti,418,512,test
+images/Realism_0096.jpg,Realism,isaac-levitan,512,303,test
+images/Romanticism_0089.jpg,Romanticism,karl-bryullov,420,512,test
+images/Realism_0099.jpg,Realism,james-tissot,341,512,test
+images/Romanticism_0092.jpg,Romanticism,ivan-aivazovsky,397,512,test
+images/Realism_0104.jpg,Realism,isaac-levitan,512,433,test
+images/Realism_0107.jpg,Realism,james-tissot,512,395,test
+images/Romanticism_0103.jpg,Romanticism,karl-bryullov,347,512,test
+images/Realism_0122.jpg,Realism,edvard-munch,512,412,test
+images/Romanticism_0105.jpg,Romanticism,dante-gabriel-rossetti,506,512,test
+images/Realism_0129.jpg,Realism,james-tissot,368,512,test
+images/Realism_0150.jpg,Realism,isaac-levitan,328,512,test
+images/Romanticism_0125.jpg,Romanticism,ivan-aivazovsky,415,512,test
+images/Romanticism_0126.jpg,Romanticism,ivan-aivazovsky,389,512,test
+images/Realism_0156.jpg,Realism,nicholas-roerich,512,277,test
+images/Realism_0161.jpg,Realism,james-tissot,358,512,test
+images/Romanticism_0138.jpg,Romanticism,dante-gabriel-rossetti,375,512,test
+images/Realism_0170.jpg,Realism,isaac-levitan,512,371,test
+images/Romanticism_0146.jpg,Romanticism,dante-gabriel-rossetti,371,512,test
+images/Realism_0172.jpg,Realism,nicholas-roerich,512,414,test
+images/Romanticism_0147.jpg,Romanticism,ivan-aivazovsky,512,344,test
+images/Romanticism_0149.jpg,Romanticism,ivan-aivazovsky,512,325,test
+images/Realism_0177.jpg,Realism,viktor-vasnetsov,394,512,test
+images/Realism_0180.jpg,Realism,isaac-levitan,512,410,test
+images/Realism_0181.jpg,Realism,isaac-levitan,512,414,test
+images/Realism_0183.jpg,Realism,nicholas-roerich,405,512,test
+images/Realism_0196.jpg,Realism,john-singer-sargent,317,512,test
+images/Romanticism_0159.jpg,Romanticism,ivan-aivazovsky,429,512,test
+images/Romanticism_0167.jpg,Romanticism,karl-bryullov,423,512,test
+images/Romanticism_0173.jpg,Romanticism,ivan-aivazovsky,512,363,test
+images/Romanticism_0177.jpg,Romanticism,karl-bryullov,441,512,test
+images/Romanticism_0180.jpg,Romanticism,ivan-aivazovsky,512,392,test
+images/Romanticism_0181.jpg,Romanticism,ivan-aivazovsky,512,372,test
+images/Romanticism_0189.jpg,Romanticism,ivan-aivazovsky,512,387,test
+images/Romanticism_0199.jpg,Romanticism,dante-gabriel-rossetti,410,512,test
