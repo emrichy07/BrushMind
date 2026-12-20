@@ -1,0 +1,102 @@
+{
+  "checkpoint": "brushmind_resnet18_reg_layer4.pt",
+  "split": "val",
+  "n_images": 149,
+  "accuracy": 0.40268456375838924,
+  "macro_f1": 0.3688941245024524,
+  "macro_f1_95ci": [
+    0.28421958785105167,
+    0.4390281671666635
+  ],
+  "baseline_chance_accuracy": 0.2,
+  "baseline_majority_accuracy": 0.2751677852348993,
+  "per_class": {
+    "Baroque": {
+      "precision": 0.625,
+      "recall": 0.7692307692307693,
+      "f1-score": 0.6896551724137931,
+      "support": 26.0
+    },
+    "Cubism": {
+      "precision": 0.6,
+      "recall": 0.15789473684210525,
+      "f1-score": 0.25,
+      "support": 19.0
+    },
+    "Impressionism": {
+      "precision": 0.32894736842105265,
+      "recall": 0.78125,
+      "f1-score": 0.46296296296296297,
+      "support": 32.0
+    },
+    "Realism": {
+      "precision": 0.3333333333333333,
+      "recall": 0.25806451612903225,
+      "f1-score": 0.2909090909090909,
+      "support": 31.0
+    },
+    "Romanticism": {
+      "precision": 0.3333333333333333,
+      "recall": 0.0975609756097561,
+      "f1-score": 0.1509433962264151,
+      "support": 41.0
+    },
+    "accuracy": 0.40268456375838924,
+    "macro avg": {
+      "precision": 0.44412280701754386,
+      "recall": 0.41280019956233255,
+      "f1-score": 0.3688941245024524,
+      "support": 149.0
+    },
+    "weighted avg": {
+      "precision": 0.41729070999646767,
+      "recall": 0.40268456375838924,
+      "f1-score": 0.35370946551032395,
+      "support": 149.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      20,
+      0,
+      2,
+      2,
+      2
+    ],
+    [
+      0,
+      3,
+      14,
+      2,
+      0
+    ],
+    [
+      1,
+      0,
+      25,
+      5,
+      1
+    ],
+    [
+      1,
+      2,
+      15,
+      8,
+      5
+    ],
+    [
+      10,
+      0,
+      20,
+      7,
+      4
+    ]
+  ],
+  "class_names": [
+    "Baroque",
+    "Cubism",
+    "Impressionism",
+    "Realism",
+    "Romanticism"
+  ]
+}
