@@ -4,8 +4,9 @@ Safe to interrupt (Ctrl+C) at any time: metadata is saved after every image.
 Styles no longer in STYLES are pruned from existing data on startup.
 
 Usage (run from the project folder):
-    python -m src.brushmind.download_data --fresh          # wipe and start over
-    python -m src.brushmind.download_data                  # resume / top up
+    python -m src.brushmind.download_data --fresh                                  # wipe, start over
+    python -m src.brushmind.download_data                                          # resume / top up
+    python -m src.brushmind.download_data --only Realism,Romanticism --no-skip     # top up new styles only
 """
 import argparse
 import csv
@@ -88,7 +89,18 @@ def main():
     parser.add_argument("--quota", type=int, default=200, help="images per style")
     parser.add_argument("--cap", type=int, default=40, help="max images per artist per style")
     parser.add_argument("--fresh", action="store_true", help="wipe existing data and start over")
+    parser.add_argument("--only", type=str, default=None,
+                        help="comma-separated styles to download (others left untouched)")
+    parser.add_argument("--no-skip", action="store_true",
+                        help="read the stream from the start instead of fast-forwarding")
     args = parser.parse_args()
+
+    active = STYLES
+    if args.only:
+        active = [s.strip() for s in args.only.split(",")]
+        unknown = [s for s in active if s not in STYLES]
+        if unknown:
+            raise SystemExit(f"--only styles must be in STYLES. Unknown: {unknown}")
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     if args.fresh or not METADATA_PATH.exists():
@@ -104,6 +116,9 @@ def main():
         prune_unused_styles()
         style_counts, artist_counts, scanned, n_rows = load_existing()
         print(f"Resuming: {n_rows} images already saved, {scanned} examples already scanned.")
+
+    if args.no_skip:
+        scanned = 0  # do not fast-forward; new styles cannot duplicate saved images
 
     ds = load_dataset(DATASET_NAME, split="train", streaming=True)
     style_feature = ds.features["style"]
@@ -121,15 +136,16 @@ def main():
     if scanned:
         ds = ds.skip(scanned)  # same seed, so this continues the same stream
 
-    target_total = args.quota * len(STYLES)
-    progress = tqdm(total=target_total, initial=n_rows, desc="Saving images")
+    target_total = args.quota * len(active)
+    initial = sum(style_counts[s] for s in active)
+    progress = tqdm(total=target_total, initial=initial, desc="Saving images")
     skipped_corrupt = 0
 
     csv_file = open(METADATA_PATH, "a", newline="", encoding="utf-8")
     writer = csv.DictWriter(csv_file, fieldnames=FIELDS)
 
     try:
-        if all(style_counts[s] >= args.quota for s in STYLES):
+        if all(style_counts[s] >= args.quota for s in active):
             print("Quotas already full.")
             return
 
@@ -139,7 +155,7 @@ def main():
                 save_progress(scanned)
 
             style = label_name(style_feature, example["style"])
-            if style not in STYLES or style_counts[style] >= args.quota:
+            if style not in active or style_counts[style] >= args.quota:
                 continue
 
             artist = label_name(artist_feature, example["artist"])
@@ -171,7 +187,7 @@ def main():
             progress.update(1)
             progress.set_postfix(scanned=scanned)
 
-            if all(style_counts[s] >= args.quota for s in STYLES):
+            if all(style_counts[s] >= args.quota for s in active):
                 break
     finally:
         csv_file.close()
@@ -179,7 +195,7 @@ def main():
         progress.close()
 
     print("\n--- Download summary ---")
-    print(f"Examples scanned: {scanned}")
+    print(f"Examples scanned this run: {scanned}")
     print(f"Corrupt images skipped this run: {skipped_corrupt}")
     for style in STYLES:
         n_artists = len({a for (s, a) in artist_counts if s == style})

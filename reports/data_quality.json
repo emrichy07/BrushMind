@@ -1,0 +1,17 @@
+{
+  "total_records": 921,
+  "unreadable_removed": [],
+  "usable_images": 921,
+  "images_per_split": {
+    "train": 623,
+    "val": 149,
+    "test": 149
+  },
+  "artists_per_split": {
+    "train": 52,
+    "val": 11,
+    "test": 18
+  },
+  "artist_leakage": false,
+  "seed": 42
+}
