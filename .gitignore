@@ -1,0 +1,20 @@
+# Environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Data (check licence before redistributing images)
+data/
+
+# Large artefacts (keep small final weights only if you choose to)
+*.pt
+*.pth
+!models/brushmind_resnet18.pt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
