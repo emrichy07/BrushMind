@@ -1,0 +1,6 @@
+style,edge_density_mean,edge_density_std,texture_variation_mean,texture_variation_std,orientation_coherence_mean,orientation_coherence_std
+Baroque,0.034,0.028,12.921,5.511,0.094,0.062
+Cubism,0.059,0.033,19.143,7.929,0.131,0.082
+Impressionism,0.04,0.027,15.213,4.681,0.133,0.091
+Realism,0.032,0.026,13.037,5.435,0.111,0.087
+Romanticism,0.032,0.029,13.141,6.132,0.112,0.077
